@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project-specific ---
+# Data files are large and are downloaded by scripts/download_data.py
+data/
+*.h5ad
+*.h5
+# cell2location model outputs
+models/
+# OS files
+Thumbs.db
+.DS_Store
