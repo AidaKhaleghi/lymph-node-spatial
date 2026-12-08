@@ -7,3 +7,12 @@ paths:
   processed_dir: data/processed
   figures_dir: figures
   results_dir: results
+
+qc:
+  min_counts: 5000          # valley in the total-counts histogram (notebook 02)
+  max_pct_mt: 10            # safety limit; removes no spots in this sample
+  min_cells_per_gene: 10
+
+normalization:
+  target_sum: 10000
+  n_top_genes: 2000
