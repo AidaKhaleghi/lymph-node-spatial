@@ -16,3 +16,10 @@ qc:
 normalization:
   target_sum: 10000
   n_top_genes: 2000
+
+clustering:
+  n_pcs_compute: 50     # number of principal components to compute
+  n_pcs: 30             # number used for the neighbor graph; check the elbow plot
+  n_neighbors: 15
+  resolutions: [0.3, 0.5, 1.0]
+  resolution: 0.5       # chosen in notebook 03: follicles form their own cluster
