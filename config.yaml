@@ -23,3 +23,13 @@ clustering:
   n_neighbors: 15
   resolutions: [0.3, 0.5, 1.0]
   resolution: 0.5       # chosen in notebook 03: follicles form their own cluster
+
+cell2location:
+  reference_url: https://cell2location.cog.sanger.ac.uk/paper/integrated_lymphoid_organ_scrna/RegressionNBV4Torch_57covariates_73260cells_10237genes/sc.h5ad
+  ref_batch_key: Sample          # donor sample in the reference
+  ref_labels_key: Subset         # cell-type labels
+  ref_covariate_keys: [Method]   # 3' vs 5' sequencing chemistry
+  ref_max_epochs: 250
+  n_cells_per_location: 30       # expected cells per spot (tutorial value for this tissue)
+  detection_alpha: 20            # tutorial default
+  max_epochs: 30000
