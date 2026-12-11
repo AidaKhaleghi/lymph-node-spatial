@@ -33,3 +33,7 @@ cell2location:
   n_cells_per_location: 30       # expected cells per spot (tutorial value for this tissue)
   detection_alpha: 20            # tutorial default
   max_epochs: 30000
+
+spatial:
+  n_neighs: 6        # Visium spots sit on a hexagonal grid: 6 direct neighbours
+  n_perms: 100       # permutations for Moran's I p-values
