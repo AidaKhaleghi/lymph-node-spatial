@@ -2,7 +2,7 @@
 
 End-to-end analysis of a 10x Visium section of a human lymph node: quality control, unsupervised clustering, cell-type deconvolution with cell2location, spatially variable genes, and neighbourhood analysis.
 
-**Research question:** Which cell types are present in the lymph node, and which cell types sit next to each other in the tissue?
+**Question:** Which cell types are present in the lymph node, and which cell types sit next to each other in the tissue?
 
 <p align="center">
   <img src="figures/03_regions_on_tissue.png" width="48%" alt="Tissue regions from Leiden clustering">
@@ -48,20 +48,11 @@ Data files are not stored in this repository. `scripts/download_data.py` downloa
 
 **Key decisions** (all parameters are in [`config.yaml`](config.yaml)):
 
-- **QC threshold from the data, not from a tutorial.** Spots with fewer than 5,000 counts were removed, at the valley of the count distribution. Most removed spots formed a rectangular block that does not follow tissue structure, which suggests a technical artifact. In total, 44 spots (1.1%) were removed.
+- **QC threshold from the data.** Spots with fewer than 5,000 counts were removed, at the valley of the count distribution. Most removed spots formed a rectangular block that does not follow tissue structure, which suggests a technical artifact. In total, 44 spots (1.1%) were removed.
 - **High-mitochondrial spots were kept.** They form one connected region. Clustering later showed that this region is stroma (collagen and VIM expression), not damaged tissue.
 - **Resolution 0.5** was chosen because follicles form their own cluster, while resolution 1.0 gives scattered clusters without tissue structure.
 - **cell2location on raw counts with Ensembl IDs.** The model used `layers["counts"]`, mitochondrial genes were removed, and genes were matched by Ensembl ID (10,039 shared genes). Plots use the 5% posterior quantile (q05), a conservative abundance estimate.
 - **Spatial statistics ranked by effect size.** With about 4,000 spots, almost any pattern is significant, so genes are ranked by Moran's I rather than by p-value.
-
-## Limitations
-
-- **One tissue section from one donor.** The findings describe this section and need replication in more samples.
-- **Spots are not cells.** Each Visium spot is 55 µm wide and contains several cells. Region labels and co-localization describe mixtures, not single cells.
-- **Manual annotation.** Region names are based on marker genes and anatomy knowledge, not on a formal classifier.
-- **Partly circular evidence.** The interferon-high region and the `B_IFN` cell type are both defined by interferon-stimulated genes, so their agreement is expected.
-- **Rare reference cell types.** Mast cells (18 cells), VSMC (40), DC_CCR7+ (42), and FDC (76) have less reliable signatures.
-- **Default priors.** `N_cells_per_location = 30` and `detection_alpha = 20` follow the cell2location tutorial and were not tuned with cell counts from the H&E image.
 
 ## Reproduce the analysis
 
@@ -96,13 +87,6 @@ lymph-node-spatial/
 ├── results/                 tables: markers, abundances, Moran's I, enrichment
 └── figures/                 all figures
 ```
-
-## References
-
-- Kleshchevnikov V. et al. Cell2location maps fine-grained cell types in spatial transcriptomics. *Nature Biotechnology* 40, 661–671 (2022).
-- Palla G. et al. Squidpy: a scalable framework for spatial omics analysis. *Nature Methods* 19, 171–178 (2022).
-- Wolf F. A., Angerer P., Theis F. J. SCANPY: large-scale single-cell gene expression data analysis. *Genome Biology* 19, 15 (2018).
-- Traag V. A., Waltman L., van Eck N. J. From Louvain to Leiden: guaranteeing well-connected communities. *Scientific Reports* 9, 5233 (2019).
 
 ## License
 
