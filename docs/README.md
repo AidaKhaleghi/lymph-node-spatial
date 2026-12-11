@@ -23,8 +23,8 @@ Every technical term is defined the first time it appears. The [glossary](glossa
 | 2 | [The immune system and the lymph node](02_immune_system_lymph_node.md) | ✅ |
 | | **Part II: How gene expression is measured** | |
 | 3 | [RNA sequencing: reads, UMIs, and the count matrix](03_rna_sequencing.md) | ✅ |
-| 4 | Single-cell RNA sequencing | ⬜ |
-| 5 | Spatial transcriptomics and the Visium platform | ⬜ |
+| 4 | [Single-cell RNA sequencing](04_single_cell_rna_seq.md) | ✅ |
+| 5 | [Spatial transcriptomics and the Visium platform](05_spatial_transcriptomics_visium.md) | ✅ |
 | | **Part III: Data and working environment** | |
 | 6 | The Python data stack and the AnnData object | ⬜ |
 | 7 | A reproducible analysis project | ⬜ |

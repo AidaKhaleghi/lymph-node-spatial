@@ -4,53 +4,91 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 
 | Term | Definition | Chapter |
 |---|---|---|
+| 3′ / 5′ chemistry | Kits that read near the end or near the start of each RNA | [4](04_single_cell_rna_seq.md) |
 | 3′ method | Sequencing method that reads near the poly(A) end of RNA | [3](03_rna_sequencing.md) |
 | Adapter | Known DNA sequence attached to fragment ends for sequencing | [3](03_rna_sequencing.md) |
 | Adaptive immunity | Slower, antigen-specific immune response with memory | [2](02_immune_system_lymph_node.md) |
 | Afferent / efferent | Carrying towards / carrying away | [2](02_immune_system_lymph_node.md) |
 | Affinity | Strength of binding between an antibody and its antigen | [2](02_immune_system_lymph_node.md) |
 | Alignment (mapping) | Finding the genome position that matches a read | [3](03_rna_sequencing.md) |
+| Ambient RNA | Free RNA in the cell suspension that enters all droplets | [4](04_single_cell_rna_seq.md) |
 | Amplification bias | Unequal copying of different sequences during PCR | [3](03_rna_sequencing.md) |
 | Antibody | Y-shaped protein that binds one specific antigen | [2](02_immune_system_lymph_node.md) |
 | Antigen | A molecule that the immune system can recognize | [2](02_immune_system_lymph_node.md) |
 | Antigen presentation | Display of antigen fragments on MHC proteins for T cells | [2](02_immune_system_lymph_node.md) |
+| `array_row`, `array_col` | Integer grid position of a spot | [5](05_spatial_transcriptomics_visium.md) |
 | B-cell receptor (BCR) / T-cell receptor (TCR) | Antigen receptors on B and T cells | [2](02_immune_system_lymph_node.md) |
 | Barcode | DNA sequence that labels all molecules from one cell or spot | [3](03_rna_sequencing.md) |
+| Batch | Samples processed together under the same technical conditions | [4](04_single_cell_rna_seq.md) |
+| Batch correction | Methods that remove batch effects and keep biological differences | [4](04_single_cell_rna_seq.md) |
+| Batch effect | Systematic technical difference between batches | [4](04_single_cell_rna_seq.md) |
+| Bin | Group of neighbouring Visium HD squares combined into one unit | [5](05_spatial_transcriptomics_visium.md) |
+| Capture area | Square region of a Visium slide with barcoded spots (6.5 × 6.5 mm) | [5](05_spatial_transcriptomics_visium.md) |
 | Capture efficiency | Fraction of RNA molecules that a method detects | [3](03_rna_sequencing.md) |
 | CD (cluster of differentiation) | Naming system for cell surface proteins | [2](02_immune_system_lymph_node.md) |
 | cDNA | Complementary DNA: the DNA copy of an RNA molecule | [3](03_rna_sequencing.md) |
+| Cell atlas | Large annotated single-cell collection used as a reference | [4](04_single_cell_rna_seq.md) |
+| Cell barcode | Barcode that labels all molecules from one droplet (one cell) | [4](04_single_cell_rna_seq.md) |
+| Cell calling | Deciding which barcodes belong to real cells | [4](04_single_cell_rna_seq.md) |
+| Cell lysis | Breaking a cell open to release its contents | [4](04_single_cell_rna_seq.md) |
+| Cell segmentation | Finding cell borders in an image | [5](05_spatial_transcriptomics_visium.md) |
+| Cell state | Temporary condition of a cell, for example dividing or activated | [4](04_single_cell_rna_seq.md) |
+| Cell suspension | Single cells floating in a liquid | [4](04_single_cell_rna_seq.md) |
 | Cell type | A group of cells with the same structure and job | [1](01_cells_dna_genes_rna.md) |
+| Cell-type annotation | Assigning cell-type names to cells or clusters | [4](04_single_cell_rna_seq.md) |
 | Chemokine | Small secreted protein that attracts cells with the matching receptor | [2](02_immune_system_lymph_node.md) |
 | Chemotaxis | Directed cell movement towards a higher chemokine concentration | [2](02_immune_system_lymph_node.md) |
 | Class switching | Change of a B cell's antibody class, keeping its antigen specificity | [2](02_immune_system_lymph_node.md) |
 | Clonal expansion | Repeated division of a B or T cell after it recognizes its antigen | [2](02_immune_system_lymph_node.md) |
+| Confounding | When two possible causes of a difference cannot be separated | [4](04_single_cell_rna_seq.md) |
 | Cortex / paracortex / medulla | Outer B-cell zone / middle T-cell zone / inner zone of a lymph node | [2](02_immune_system_lymph_node.md) |
 | Count | Number of RNA molecules detected for one gene in one spot or cell | [1](01_cells_dna_genes_rna.md) |
 | Count matrix | Table of UMI counts: spots or cells × genes | [3](03_rna_sequencing.md) |
+| Cryostat | Instrument that cuts frozen tissue into thin sections | [5](05_spatial_transcriptomics_visium.md) |
+| CytAssist | 10x instrument that transfers probes from a tissue slide to a Visium slide | [5](05_spatial_transcriptomics_visium.md) |
+| Deconvolution | Estimating the cell-type mixture of each spot from reference signatures | [4](04_single_cell_rna_seq.md) |
+| Dissociation | Separating a tissue into single cells | [4](04_single_cell_rna_seq.md) |
 | Distribution | Description of how often each possible value occurs | [3](03_rna_sequencing.md) |
 | DNA | Double-stranded molecule that stores genetic information as a sequence of A, C, G, T | [1](01_cells_dna_genes_rna.md) |
+| Doublet | Droplet that contained two cells, which share one barcode | [4](04_single_cell_rna_seq.md) |
+| Dropout | A gene expressed in a cell but not detected (0 UMIs) | [4](04_single_cell_rna_seq.md) |
 | Ensembl ID | Stable gene identifier, for example `ENSG00000156738` | [1](01_cells_dna_genes_rna.md) |
 | Exon / intron | Gene segments that are kept / removed during splicing | [1](01_cells_dna_genes_rna.md) |
 | FASTQ | Text format for reads: name, sequence, separator, quality | [3](03_rna_sequencing.md) |
 | FDC | Follicular dendritic cell; stromal cell that holds antigen for B cells | [2](02_immune_system_lymph_node.md) |
+| FFPE | Formalin-fixed, paraffin-embedded: the standard way hospitals store tissue | [5](05_spatial_transcriptomics_visium.md) |
+| Fiducial frame | Printed dot pattern around a capture area, used to align the image | [5](05_spatial_transcriptomics_visium.md) |
+| Fixation | Stopping biological processes and preserving tissue structure | [5](05_spatial_transcriptomics_visium.md) |
 | Follicle | Round cluster of B cells in the cortex | [2](02_immune_system_lymph_node.md) |
 | FRC | Fibroblastic reticular cell; stromal cell of the T-cell zone that produces CCL19 and CCL21 | [2](02_immune_system_lymph_node.md) |
+| Fresh-frozen tissue | Tissue frozen quickly after collection to preserve RNA | [5](05_spatial_transcriptomics_visium.md) |
+| Full-resolution / hires / lowres image | Original microscope image / smaller copies saved by Space Ranger | [5](05_spatial_transcriptomics_visium.md) |
+| Gel bead | Gel sphere carrying millions of oligos with one shared cell barcode | [4](04_single_cell_rna_seq.md) |
+| GEM | Gel bead-in-emulsion: a droplet with one gel bead | [4](04_single_cell_rna_seq.md) |
 | Gene | A section of DNA with instructions for one functional product | [1](01_cells_dna_genes_rna.md) |
 | Gene annotation (GTF) | File with the positions of genes and exons on the reference genome | [3](03_rna_sequencing.md) |
 | Gene expression | The use of a gene to produce RNA and protein | [1](01_cells_dna_genes_rna.md) |
+| Gene panel | Predefined list of genes that a targeted method measures | [5](05_spatial_transcriptomics_visium.md) |
 | Gene symbol | Short, readable gene name; can change | [1](01_cells_dna_genes_rna.md) |
 | Genome | The complete DNA of an organism | [1](01_cells_dna_genes_rna.md) |
 | Germinal centre | Structure in a follicle where B cells improve their antibodies | [2](02_immune_system_lymph_node.md) |
+| H&E | Hematoxylin (nuclei, purple) and eosin (cytoplasm and fibres, pink) stain | [5](05_spatial_transcriptomics_visium.md) |
 | Heavy chain / light chain | The two kinds of protein chains in an antibody (`IGH`; `IGK` or `IGL` genes) | [2](02_immune_system_lymph_node.md) |
+| Hexagonal grid | Arrangement where each spot has six neighbours at equal distance | [5](05_spatial_transcriptomics_visium.md) |
 | High endothelial venule (HEV) | Small blood vessel where lymphocytes enter a lymph node | [2](02_immune_system_lymph_node.md) |
 | Hilum | Indentation where vessels enter and leave a lymph node | [2](02_immune_system_lymph_node.md) |
+| Histology | The study of tissue structure under the microscope | [5](05_spatial_transcriptomics_visium.md) |
 | Housekeeping gene | A gene expressed in almost all cells | [1](01_cells_dna_genes_rna.md) |
+| Imaging-based method | Spatial method that detects RNA in place with fluorescent probes | [5](05_spatial_transcriptomics_visium.md) |
 | Immune system | Cells, tissues, and molecules that protect the body against infection and damage | [2](02_immune_system_lymph_node.md) |
+| In situ hybridization | Binding of probes to RNA inside the tissue | [5](05_spatial_transcriptomics_visium.md) |
 | Innate immunity | Fast, general immune response without memory | [2](02_immune_system_lymph_node.md) |
 | Interferon | Signalling protein released after virus detection | [2](02_immune_system_lymph_node.md) |
 | Interferon-stimulated gene (ISG) | Gene activated by interferon signalling | [2](02_immune_system_lymph_node.md) |
 | Isotype (antibody class) | IgM, IgD, IgG, IgA, or IgE; set by the heavy-chain constant region | [2](02_immune_system_lymph_node.md) |
+| Knee plot | Ranked UMI counts per barcode on log scales, used for cell calling | [4](04_single_cell_rna_seq.md) |
 | Leukocyte | White blood cell; any immune cell | [2](02_immune_system_lymph_node.md) |
+| Library ID | Name of a sample in `adata.uns["spatial"]` | [5](05_spatial_transcriptomics_visium.md) |
 | Library size | Total UMI count of one spot or cell (`total_counts`) | [3](03_rna_sequencing.md) |
 | Lineage | A group of cell types that develop from the same precursor cell | [2](02_immune_system_lymph_node.md) |
 | lncRNA | Long non-coding RNA: longer than 200 bases, not translated | [1](01_cells_dna_genes_rna.md) |
@@ -60,40 +98,65 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Mean / variance | Average value / measure of spread around the average | [3](03_rna_sequencing.md) |
 | Memory B cell | Long-lived B cell that reacts fast to a known antigen | [2](02_immune_system_lymph_node.md) |
 | MHC / HLA | Proteins that present antigen fragments to T cells; HLA in humans | [2](02_immune_system_lymph_node.md) |
+| Microfluidic chip | Device with very thin channels that forms droplets | [4](04_single_cell_rna_seq.md) |
 | mRNA | Messenger RNA: the RNA copy of a protein-coding gene | [1](01_cells_dna_genes_rna.md) |
 | Multi-mapping read | Read that matches several genome positions equally well | [3](03_rna_sequencing.md) |
 | Negative binomial distribution | Count distribution that allows variance larger than the mean | [3](03_rna_sequencing.md) |
+| OCT | Gel used to embed frozen tissue for cutting | [5](05_spatial_transcriptomics_visium.md) |
 | Oligo-dT primer | Primer made of T bases; binds the poly(A) tail of mRNA | [3](03_rna_sequencing.md) |
+| Oligonucleotide (oligo) | Short synthetic DNA strand | [4](04_single_cell_rna_seq.md) |
 | Overdispersion | Variance larger than the mean in count data | [3](03_rna_sequencing.md) |
 | Paired-end sequencing | Reading each fragment from both ends (Read 1, Read 2) | [3](03_rna_sequencing.md) |
 | Pathogen | An organism that causes disease | [2](02_immune_system_lymph_node.md) |
+| Pathologist | Doctor who diagnoses disease from tissue | [5](05_spatial_transcriptomics_visium.md) |
 | PCR | Polymerase chain reaction: repeated cycles that copy DNA | [3](03_rna_sequencing.md) |
+| Permeabilization | Making cell membranes porous so that RNA can leave the cells | [5](05_spatial_transcriptomics_visium.md) |
 | Phagocytosis | Taking a particle into a cell and digesting it | [2](02_immune_system_lymph_node.md) |
 | Phred quality score | Q = −10·log₁₀(p), where p is the probability of a wrong base | [3](03_rna_sequencing.md) |
+| Pixel | One point of a digital image | [5](05_spatial_transcriptomics_visium.md) |
 | Plasma cell | B cell specialized in secreting large amounts of antibody | [2](02_immune_system_lymph_node.md) |
+| Plate-based method | Single-cell method with one cell per well, for example Smart-seq2 | [4](04_single_cell_rna_seq.md) |
 | Poisson distribution | Count distribution where variance equals mean | [3](03_rna_sequencing.md) |
 | Poly(A) tail | Chain of adenine bases at the end of most mRNAs; used to capture RNA | [1](01_cells_dna_genes_rna.md) |
 | Primer | Short single-stranded DNA that gives an enzyme a starting point | [3](03_rna_sequencing.md) |
+| Probe | Short DNA or RNA strand that binds one specific target sequence | [5](05_spatial_transcriptomics_visium.md) |
 | Read | Base sequence reported for one fragment | [3](03_rna_sequencing.md) |
 | Reference genome | Standard DNA sequence of a species, for example GRCh38 | [3](03_rna_sequencing.md) |
+| Reference mapping | Labelling new cells by similarity to an annotated reference | [4](04_single_cell_rna_seq.md) |
+| Resolution | Smallest distance at which two points can be told apart | [5](05_spatial_transcriptomics_visium.md) |
 | Reverse transcription | Building a DNA strand from an RNA template | [3](03_rna_sequencing.md) |
 | RNA | Single-stranded molecule similar to DNA, with U instead of T | [1](01_cells_dna_genes_rna.md) |
+| RNA diffusion | Sideways movement of RNA before capture, which blurs boundaries | [5](05_spatial_transcriptomics_visium.md) |
 | RNA sequencing (RNA-seq) | Determining the sequences of many RNA molecules to measure gene expression | [3](03_rna_sequencing.md) |
+| Scale factor | Number that converts full-resolution coordinates to a smaller image | [5](05_spatial_transcriptomics_visium.md) |
+| Secondary lymphoid organs | Organs where adaptive immune responses start: lymph nodes, tonsils, spleen | [4](04_single_cell_rna_seq.md) |
 | Sequencing by synthesis | Illumina method that reads one base per cycle with fluorescent nucleotides | [3](03_rna_sequencing.md) |
 | Sequencing depth | Number of reads per sample, cell, or spot | [3](03_rna_sequencing.md) |
 | Sequencing library | Final collection of DNA fragments with adapters, ready for sequencing | [3](03_rna_sequencing.md) |
 | Sequencing saturation | Fraction of reads that are duplicates of already seen molecules | [3](03_rna_sequencing.md) |
+| Sequencing-based method | Spatial method that captures RNA on a barcoded surface and sequences it | [5](05_spatial_transcriptomics_visium.md) |
+| Single-cell RNA-seq (scRNA-seq) | RNA sequencing of individual cells | [4](04_single_cell_rna_seq.md) |
+| Single-nucleus RNA-seq (snRNA-seq) | RNA sequencing of isolated nuclei instead of whole cells | [4](04_single_cell_rna_seq.md) |
 | Sinus | Channel in a lymph node that carries lymph | [2](02_immune_system_lymph_node.md) |
 | Somatic hypermutation | Random mutation of antibody genes in germinal centre B cells | [2](02_immune_system_lymph_node.md) |
 | Space Ranger | 10x Genomics software that turns Visium FASTQ files into a count matrix | [3](03_rna_sequencing.md) |
 | Sparse matrix | Matrix with mostly zeros, stored as non-zero entries and positions | [3](03_rna_sequencing.md) |
+| Spatial barcode | Barcode that identifies one spot position on the slide | [5](05_spatial_transcriptomics_visium.md) |
+| Spatial transcriptomics | Methods that measure gene expression and keep the position of each measurement | [5](05_spatial_transcriptomics_visium.md) |
 | Splice-aware aligner | Aligner that can map reads across exon junctions | [3](03_rna_sequencing.md) |
+| Spot | 55 µm circle of capture oligos on a Visium slide | [5](05_spatial_transcriptomics_visium.md) |
+| Stress-response genes | Genes activated by stress, for example during dissociation (`FOS`, `JUN`) | [4](04_single_cell_rna_seq.md) |
 | Stromal cell | A non-immune cell that builds the structure of an organ | [2](02_immune_system_lymph_node.md) |
 | Tfh cell | T follicular helper cell; helps B cells in germinal centres | [2](02_immune_system_lymph_node.md) |
+| Tissue optimization | Experiment that finds the best permeabilization time for a tissue | [5](05_spatial_transcriptomics_visium.md) |
 | Transcription | Copying a gene's DNA into RNA | [1](01_cells_dna_genes_rna.md) |
 | Transcription factor | A protein that binds DNA and increases or decreases transcription | [1](01_cells_dna_genes_rna.md) |
 | Transcriptome | All RNA molecules in a cell or sample at one moment | [1](01_cells_dna_genes_rna.md) |
 | Translation | Building a protein from an mRNA on a ribosome | [1](01_cells_dna_genes_rna.md) |
 | Treg | Regulatory T cell; suppresses immune responses | [2](02_immune_system_lymph_node.md) |
+| UMAP embedding | Two-dimensional placement of cells by expression similarity | [4](04_single_cell_rna_seq.md) |
 | UMI | Unique molecular identifier: random sequence that labels one original molecule | [3](03_rna_sequencing.md) |
 | UMI deduplication | Counting unique UMIs instead of reads, to remove PCR duplicates | [3](03_rna_sequencing.md) |
+| V(D)J sequencing | Sequencing of the variable regions of BCRs and TCRs | [4](04_single_cell_rna_seq.md) |
+| Visium HD | Visium version with a continuous grid of 2 µm squares | [5](05_spatial_transcriptomics_visium.md) |
+| λ (lambda) | The average number of events in a Poisson distribution | [4](04_single_cell_rna_seq.md) |
