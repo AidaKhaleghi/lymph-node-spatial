@@ -37,3 +37,5 @@ cell2location:
 spatial:
   n_neighs: 6        # Visium spots sit on a hexagonal grid: 6 direct neighbours
   n_perms: 100       # permutations for Moran's I p-values
+
+  nhood_perms: 1000  # permutations for neighbourhood enrichment
