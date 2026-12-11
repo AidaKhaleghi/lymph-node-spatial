@@ -20,9 +20,9 @@ Every technical term is defined the first time it appears. The [glossary](glossa
 |---|---|---|
 | | **Part I: Biology foundations** | |
 | 1 | [Cells, DNA, genes, and RNA](01_cells_dna_genes_rna.md) | ✅ |
-| 2 | The immune system and the lymph node | ⬜ |
+| 2 | [The immune system and the lymph node](02_immune_system_lymph_node.md) | ✅ |
 | | **Part II: How gene expression is measured** | |
-| 3 | RNA sequencing: reads, UMIs, and the count matrix | ⬜ |
+| 3 | [RNA sequencing: reads, UMIs, and the count matrix](03_rna_sequencing.md) | ✅ |
 | 4 | Single-cell RNA sequencing | ⬜ |
 | 5 | Spatial transcriptomics and the Visium platform | ⬜ |
 | | **Part III: Data and working environment** | |
