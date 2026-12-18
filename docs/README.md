@@ -31,9 +31,9 @@ Every technical term is defined the first time it appears. The [glossary](glossa
 | | **Part IV: Analysis methods** | |
 | 8 | [Quality control and normalization](08_qc_normalization.md) | ✅ |
 | 9 | [PCA, neighbour graphs, UMAP, and clustering](09_pca_graphs_umap_clustering.md) | ✅ |
-| 10 | Marker genes and statistical testing | ⬜ |
-| 11 | Deconvolution and Bayesian models | ⬜ |
-| 12 | Spatial statistics | ⬜ |
+| 10 | [Marker genes and statistical testing](10_marker_genes_statistics.md) | ✅ |
+| 11 | [Deconvolution and Bayesian models](11_deconvolution_bayesian_models.md) | ✅ |
+| 12 | [Spatial statistics](12_spatial_statistics.md) | ✅ |
 | 13 | Neighbourhood analysis and cellular niches | ⬜ |
 | | **Part V: Beyond the project** | |
 | 14 | Interpreting results and reading papers | ⬜ |
