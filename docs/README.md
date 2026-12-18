@@ -26,7 +26,7 @@ Every technical term is defined the first time it appears. The [glossary](glossa
 | 4 | [Single-cell RNA sequencing](04_single_cell_rna_seq.md) | ✅ |
 | 5 | [Spatial transcriptomics and the Visium platform](05_spatial_transcriptomics_visium.md) | ✅ |
 | | **Part III: Data and working environment** | |
-| 6 | The Python data stack and the AnnData object | ⬜ |
+| 6 | [The Python data stack and the AnnData object](06_python_data_stack_anndata.md) | ✅ |
 | 7 | A reproducible analysis project | ⬜ |
 | | **Part IV: Analysis methods** | |
 | 8 | Quality control and normalization | ⬜ |
