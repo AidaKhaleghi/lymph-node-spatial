@@ -29,8 +29,8 @@ Every technical term is defined the first time it appears. The [glossary](glossa
 | 6 | [The Python data stack and the AnnData object](06_python_data_stack_anndata.md) | ✅ |
 | 7 | [A reproducible analysis project](07_reproducible_project.md) | ✅ |
 | | **Part IV: Analysis methods** | |
-| 8 | Quality control and normalization | ⬜ |
-| 9 | PCA, neighbour graphs, UMAP, and clustering | ⬜ |
+| 8 | [Quality control and normalization](08_qc_normalization.md) | ✅ |
+| 9 | [PCA, neighbour graphs, UMAP, and clustering](09_pca_graphs_umap_clustering.md) | ✅ |
 | 10 | Marker genes and statistical testing | ⬜ |
 | 11 | Deconvolution and Bayesian models | ⬜ |
 | 12 | Spatial statistics | ⬜ |
