@@ -34,11 +34,11 @@ Every technical term is defined the first time it appears. The [glossary](glossa
 | 10 | [Marker genes and statistical testing](10_marker_genes_statistics.md) | ✅ |
 | 11 | [Deconvolution and Bayesian models](11_deconvolution_bayesian_models.md) | ✅ |
 | 12 | [Spatial statistics](12_spatial_statistics.md) | ✅ |
-| 13 | Neighbourhood analysis and cellular niches | ⬜ |
+| 13 | [Neighbourhood analysis and cellular niches](13_neighbourhoods_niches.md) | ✅ |
 | | **Part V: Beyond the project** | |
-| 14 | Interpreting results and reading papers | ⬜ |
-| 15 | Next steps | ⬜ |
-| | [Glossary](glossary.md) | 🚧 |
+| 14 | [Interpreting results and reading papers](14_interpreting_results_reading_papers.md) | ✅ |
+| 15 | [Next steps](15_next_steps.md) | ✅ |
+| | [Glossary](glossary.md) | ✅ |
 
 ## How to use the hands-on parts
 

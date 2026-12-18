@@ -7,6 +7,7 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | 3′ / 5′ chemistry | Kits that read near the end or near the start of each RNA | [4](04_single_cell_rna_seq.md) |
 | 3′ method | Sequencing method that reads near the poly(A) end of RNA | [3](03_rna_sequencing.md) |
 | Absolute path | Full path from the drive or root folder | [7](07_reproducible_project.md) |
+| Abstract | One-paragraph summary of a paper | [14](14_interpreting_results_reading_papers.md) |
 | Abundance (*w*s,f) | Estimated number of cells of type f in spot s | [11](11_deconvolution_bayesian_models.md) |
 | Adam | Gradient descent variant with adaptive step sizes | [11](11_deconvolution_bayesian_models.md) |
 | Adapter | Known DNA sequence attached to fragment ends for sequencing | [3](03_rna_sequencing.md) |
@@ -40,6 +41,8 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Bayesian statistics | Statistics that combines data with prior distributions over parameters | [11](11_deconvolution_bayesian_models.md) |
 | Benjamini–Hochberg (BH) procedure | Method that controls the FDR | [10](10_marker_genes_statistics.md) |
 | Bin | Group of neighbouring Visium HD squares combined into one unit | [5](05_spatial_transcriptomics_visium.md) |
+| Bioconductor | Collection of R packages for genomics | [15](15_next_steps.md) |
+| Bivariate spatial correlation | Correlation of one variable with the neighbour average of another | [13](13_neighbourhoods_niches.md) |
 | Bonferroni correction | Dividing α by the number of tests; controls the FWER | [10](10_marker_genes_statistics.md) |
 | Boolean mask | Array of True/False values that selects elements | [6](06_python_data_stack_anndata.md) |
 | Branch | Independent line of commits | [7](07_reproducible_project.md) |
@@ -59,17 +62,27 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Cell suspension | Single cells floating in a liquid | [4](04_single_cell_rna_seq.md) |
 | Cell type | A group of cells with the same structure and job | [1](01_cells_dna_genes_rna.md) |
 | Cell-type annotation | Assigning cell-type names to cells or clusters | [4](04_single_cell_rna_seq.md) |
+| Cellular neighbourhood | Niche defined by the composition around each cell or spot | [13](13_neighbourhoods_niches.md) |
+| Cellular niche | Local tissue environment with a typical combination of cell types | [13](13_neighbourhoods_niches.md) |
 | Chained assignment | Assigning through two selection steps; does not change the original | [6](06_python_data_stack_anndata.md) |
 | Chemokine | Small secreted protein that attracts cells with the matching receptor | [2](02_immune_system_lymph_node.md) |
 | Chemotaxis | Directed cell movement towards a higher chemokine concentration | [2](02_immune_system_lymph_node.md) |
+| Cherry-picking | Showing only the most convincing examples | [14](14_interpreting_results_reading_papers.md) |
+| Claim | General statement beyond one dataset | [14](14_interpreting_results_reading_papers.md) |
 | Class switching | Change of a B cell's antibody class, keeping its antigen specificity | [2](02_immune_system_lymph_node.md) |
 | Clonal expansion | Repeated division of a B or T cell after it recognizes its antigen | [2](02_immune_system_lymph_node.md) |
 | Clustering | Dividing points into groups of similar points | [9](09_pca_graphs_umap_clustering.md) |
+| Co-localization | Two cell types appearing in the same spots | [13](13_neighbourhoods_niches.md) |
+| Co-occurrence | Ratio of finding one label near another at a given distance, compared with chance | [13](13_neighbourhoods_niches.md) |
+| Colour-blind-safe palette | Colours that people with colour vision deficiency can tell apart | [14](14_interpreting_results_reading_papers.md) |
 | Commit | Saved record of the state of all tracked files, with a message and an ID | [7](07_reproducible_project.md) |
 | Community | Set of graph nodes with many internal and few external edges | [9](09_pca_graphs_umap_clustering.md) |
 | Composition effect | Distortion of normalized values when a few genes take a large share of counts | [8](08_qc_normalization.md) |
+| Compositional data | Data whose parts sum to a fixed total | [13](13_neighbourhoods_niches.md) |
 | Configuration file | File that stores settings separately from code | [7](07_reproducible_project.md) |
+| Confirmation bias | Favouring evidence that fits expectations | [14](14_interpreting_results_reading_papers.md) |
 | Confounding | When two possible causes of a difference cannot be separated | [4](04_single_cell_rna_seq.md) |
+| Control | Test with a known correct answer | [14](14_interpreting_results_reading_papers.md) |
 | Converged | Training reached a point where more steps do not improve the fit | [11](11_deconvolution_bayesian_models.md) |
 | Copy | Independent object with its own data | [6](06_python_data_stack_anndata.md) |
 | Copy-on-write | pandas 3 behaviour: every selection acts as an independent object | [6](06_python_data_stack_anndata.md) |
@@ -91,6 +104,7 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Delaunay triangulation | Graph that connects points into non-overlapping triangles | [12](12_spatial_statistics.md) |
 | Density | Curve whose area over an interval gives the probability of that interval | [11](11_deconvolution_bayesian_models.md) |
 | Dependency | Package that a project needs | [7](07_reproducible_project.md) |
+| Descriptive / comparative / causal question | What is there / how groups differ / what causes what | [14](14_interpreting_results_reading_papers.md) |
 | Detection efficiency (*y*s) | Spot-specific RNA capture level | [11](11_deconvolution_bayesian_models.md) |
 | Detection rate (`pct_nz`) | Share of spots with a non-zero value for a gene | [10](10_marker_genes_statistics.md) |
 | Development dependency | Package needed to work on a project, not to run the analysis | [7](07_reproducible_project.md) |
@@ -112,12 +126,14 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Eigenvector / eigenvalue | Direction that a matrix only stretches / the stretch factor (variance for PCA) | [9](09_pca_graphs_umap_clustering.md) |
 | ELBO (evidence lower bound) | Quantity that variational inference maximizes; the loss is its negative | [11](11_deconvolution_bayesian_models.md) |
 | Elbow plot | Plot of explained variance per PC, used to choose the number of PCs | [9](09_pca_graphs_umap_clustering.md) |
+| Enriched / depleted | More / fewer contacts than expected by chance | [13](13_neighbourhoods_niches.md) |
 | Ensembl ID | Stable gene identifier, for example `ENSG00000156738` | [1](01_cells_dna_genes_rna.md) |
 | Euclidean distance | Straight-line distance between two points | [9](09_pca_graphs_umap_clustering.md) |
 | Evidence | Probability of the data over all parameter values | [11](11_deconvolution_bayesian_models.md) |
 | Exchangeability | Assumption that all arrangements are equally likely under the null hypothesis | [12](12_spatial_statistics.md) |
 | Exon / intron | Gene segments that are kept / removed during splicing | [1](01_cells_dna_genes_rna.md) |
 | Explained variance ratio | Share of total variance captured by one PC | [9](09_pca_graphs_umap_clustering.md) |
+| Factor / loading (NMF) | A group of co-occurring cell types / a cell type's weight in it | [13](13_neighbourhoods_niches.md) |
 | False discovery rate (FDR) | Expected share of false positives among significant results | [10](10_marker_genes_statistics.md) |
 | Family-wise error rate (FWER) | Probability of at least one false positive among all tests | [10](10_marker_genes_statistics.md) |
 | FASTQ | Text format for reads: name, sequence, separator, quality | [3](03_rna_sequencing.md) |
@@ -125,6 +141,7 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Feature / feature selection | Measured variable (gene) / choosing a subset of features | [8](08_qc_normalization.md) |
 | FFPE | Formalin-fixed, paraffin-embedded: the standard way hospitals store tissue | [5](05_spatial_transcriptomics_visium.md) |
 | Fiducial frame | Printed dot pattern around a capture area, used to align the image | [5](05_spatial_transcriptomics_visium.md) |
+| Figure legend | Text that explains a figure: content, units, sample size, method | [14](14_interpreting_results_reading_papers.md) |
 | First law of geography | Near things are more related than distant things (Tobler, 1970) | [12](12_spatial_statistics.md) |
 | Fixation | Stopping biological processes and preserving tissue structure | [5](05_spatial_transcriptomics_visium.md) |
 | Fixed threshold | Threshold chosen in advance, independent of the data | [8](08_qc_normalization.md) |
@@ -135,6 +152,7 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Full-resolution / hires / lowres image | Original microscope image / smaller copies saved by Space Ranger | [5](05_spatial_transcriptomics_visium.md) |
 | Gamma distribution | Continuous distribution for positive values, with shape and rate | [11](11_deconvolution_bayesian_models.md) |
 | Gamma–Poisson mixture | Poisson counts whose rate is drawn from a Gamma distribution; gives the NB distribution | [11](11_deconvolution_bayesian_models.md) |
+| Garden of forking paths | False positives from trying many analysis choices and reporting the best | [14](14_interpreting_results_reading_papers.md) |
 | Gaussian process | Statistical model for smooth functions with distance-dependent correlation | [12](12_spatial_statistics.md) |
 | Geary's C | Global measure of spatial autocorrelation based on differences between neighbours | [12](12_spatial_statistics.md) |
 | Gel bead | Gel sphere carrying millions of oligos with one shared cell barcode | [4](04_single_cell_rna_seq.md) |
@@ -145,6 +163,7 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Gene expression space | Space with one dimension per gene, in which each spot is a point | [9](09_pca_graphs_umap_clustering.md) |
 | Gene panel | Predefined list of genes that a targeted method measures | [5](05_spatial_transcriptomics_visium.md) |
 | Gene symbol | Short, readable gene name; can change | [1](01_cells_dna_genes_rna.md) |
+| Generalized linear model (GLM) | Regression model for counts and other non-normal data | [15](15_next_steps.md) |
 | Genome | The complete DNA of an organism | [1](01_cells_dna_genes_rna.md) |
 | Germinal centre | Structure in a follicle where B cells improve their antibodies | [2](02_immune_system_lymph_node.md) |
 | Getis–Ord Gi\* | Local statistic that finds hotspots and coldspots | [12](12_spatial_statistics.md) |
@@ -170,16 +189,22 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Hypothesis test | Formal procedure to decide whether data contradict a "no difference" statement | [10](10_marker_genes_statistics.md) |
 | Imaging-based method | Spatial method that detects RNA in place with fluorescent probes | [5](05_spatial_transcriptomics_visium.md) |
 | Immune system | Cells, tissues, and molecules that protect the body against infection and damage | [2](02_immune_system_lymph_node.md) |
+| Immunohistochemistry (IHC) / immunofluorescence (IF) | Staining proteins in tissue with antibodies, visible by colour / by fluorescence | [14](14_interpreting_results_reading_papers.md) |
 | In situ hybridization | Binding of probes to RNA inside the tissue | [5](05_spatial_transcriptomics_visium.md) |
 | In-place modification | A function changes its input object instead of returning a new one | [6](06_python_data_stack_anndata.md) |
 | Independence | One observation gives no information about another | [10](10_marker_genes_statistics.md) |
+| Independent validation | Confirmation with a different measurement or dataset | [14](14_interpreting_results_reading_papers.md) |
 | Index (pandas) | Row labels of a Series or DataFrame | [6](06_python_data_stack_anndata.md) |
 | Indexing | Selecting part of an array or table | [6](06_python_data_stack_anndata.md) |
 | Innate immunity | Fast, general immune response without memory | [2](02_immune_system_lymph_node.md) |
+| Integration (samples) | Aligning several samples so that the same cell types match | [15](15_next_steps.md) |
+| Interaction matrix | Counts of neighbour pairs between every two labels | [13](13_neighbourhoods_niches.md) |
 | Interferon | Signalling protein released after virus detection | [2](02_immune_system_lymph_node.md) |
 | Interferon-stimulated gene (ISG) | Gene activated by interferon signalling | [2](02_immune_system_lymph_node.md) |
+| Interpretation | What an observation means, based on prior knowledge | [14](14_interpreting_results_reading_papers.md) |
 | Isotype (antibody class) | IgM, IgD, IgG, IgA, or IgE; set by the heavy-chain constant region | [2](02_immune_system_lymph_node.md) |
 | JSON | Text format for structured data; used by notebook files | [7](07_reproducible_project.md) |
+| k-means clustering | Clustering by repeatedly assigning points to the nearest of k centres | [13](13_neighbourhoods_niches.md) |
 | k-nearest-neighbour (kNN) graph | Graph that connects each node to its k closest nodes | [9](09_pca_graphs_umap_clustering.md) |
 | Knee plot | Ranked UMI counts per barcode on log scales, used for cell calling | [4](04_single_cell_rna_seq.md) |
 | Layer | Alternative matrix with the same shape as `X` | [6](06_python_data_stack_anndata.md) |
@@ -189,6 +214,8 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Library / package | Collection of reusable code / its installable form | [6](06_python_data_stack_anndata.md) |
 | Library ID | Name of a sample in `adata.uns["spatial"]` | [5](05_spatial_transcriptomics_visium.md) |
 | Library size | Total UMI count of one spot or cell (`total_counts`) | [3](03_rna_sequencing.md) |
+| Ligand | Molecule from one cell that binds a receptor on another | [13](13_neighbourhoods_niches.md) |
+| Ligand–receptor analysis | Search for ligand and receptor pairs expressed by nearby cell types | [13](13_neighbourhoods_niches.md) |
 | Likelihood | Probability of the observed data for a given parameter value | [11](11_deconvolution_bayesian_models.md) |
 | Lineage | A group of cell types that develop from the same precursor cell | [2](02_immune_system_lymph_node.md) |
 | LISA | Local indicator of spatial association | [12](12_spatial_statistics.md) |
@@ -215,7 +242,9 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | MHC / HLA | Proteins that present antigen fragments to T cells; HLA in humans | [2](02_immune_system_lymph_node.md) |
 | Microfluidic chip | Device with very thin channels that forms droplets | [4](04_single_cell_rna_seq.md) |
 | `min_dist` | UMAP parameter that sets how tightly points can be packed | [9](09_pca_graphs_umap_clustering.md) |
+| Minimal code example | Shortest code that still reproduces a problem | [15](15_next_steps.md) |
 | MIT License | Permissive open-source license that allows reuse with attribution | [7](07_reproducible_project.md) |
+| Mixed model | Model with fixed effects (for example a condition) and random effects (for example a donor) | [15](15_next_steps.md) |
 | Modularity (Q) | Measure of how much a division has more internal edges than expected by chance | [9](09_pca_graphs_umap_clustering.md) |
 | Module | Part of a package, for example `sc.pp` | [6](06_python_data_stack_anndata.md) |
 | Moran scatterplot | Plot of each spot's value against its spatial lag; slope ≈ Moran's I | [12](12_spatial_statistics.md) |
@@ -229,24 +258,30 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Natural logarithm (ln) | Logarithm with base e ≈ 2.718 | [8](08_qc_normalization.md) |
 | nbstripout | Tool that removes notebook outputs before commits | [7](07_reproducible_project.md) |
 | Negative binomial distribution | Count distribution that allows variance larger than the mean | [3](03_rna_sequencing.md) |
+| Neighbourhood enrichment | Permutation test of whether two labels touch more or less than chance | [13](13_neighbourhoods_niches.md) |
 | Neural network | Flexible function with many adjustable numbers | [11](11_deconvolution_bayesian_models.md) |
 | Non-negative least squares (NNLS) | Finding non-negative coefficients that best fit data in squared distance | [11](11_deconvolution_bayesian_models.md) |
+| Non-negative matrix factorization (NMF) | Describing a non-negative table as the product of two smaller non-negative tables | [13](13_neighbourhoods_niches.md) |
 | Non-parametric test | Test that does not assume a specific distribution | [10](10_marker_genes_statistics.md) |
 | Normal distribution | Symmetric, bell-shaped distribution | [10](10_marker_genes_statistics.md) |
 | Normalization | Removing technical scale differences between spots | [8](08_qc_normalization.md) |
 | Null hypothesis (H₀) | The statement of no difference | [10](10_marker_genes_statistics.md) |
+| Null model | Description of what data would look like without the effect of interest | [13](13_neighbourhoods_niches.md) |
 | `obs` / `var` | AnnData tables for observations (spots) / variables (genes) | [6](06_python_data_stack_anndata.md) |
+| Observation | What the data show, stated with numbers | [14](14_interpreting_results_reading_papers.md) |
 | `obsm` / `varm` | Multi-dimensional arrays per spot / per gene | [6](06_python_data_stack_anndata.md) |
 | `obsp` | Pairwise spots × spots matrices, such as graphs | [6](06_python_data_stack_anndata.md) |
 | OCT | Gel used to embed frozen tissue for cutting | [5](05_spatial_transcriptomics_visium.md) |
 | Oligo-dT primer | Primer made of T bases; binds the poly(A) tail of mRNA | [3](03_rna_sequencing.md) |
 | Oligonucleotide (oligo) | Short synthetic DNA strand | [4](04_single_cell_rna_seq.md) |
 | Omics | Measurements of all molecules of one kind (genomics, transcriptomics, proteomics) | [6](06_python_data_stack_anndata.md) |
+| One-hot encoding | Table with one column per category and a 1 in the column of each item's category | [13](13_neighbourhoods_niches.md) |
 | One-versus-rest | Comparing one group with all other observations combined | [10](10_marker_genes_statistics.md) |
 | Orthogonal | At a right angle; carrying no overlapping information | [9](09_pca_graphs_umap_clustering.md) |
 | Outlier | Value far from the bulk of the data | [8](08_qc_normalization.md) |
 | Overdispersion | Variance larger than the mean in count data | [3](03_rna_sequencing.md) |
 | Overdispersion (1/α) | Strength of extra variance beyond Poisson in an NB distribution | [11](11_deconvolution_bayesian_models.md) |
+| p-hacking | Choosing analyses to reach small p-values | [14](14_interpreting_results_reading_papers.md) |
 | p-value | Probability of a result at least as extreme as observed, if H₀ were true | [10](10_marker_genes_statistics.md) |
 | Paired-end sequencing | Reading each fragment from both ends (Read 1, Read 2) | [3](03_rna_sequencing.md) |
 | Parameter | Number that sets the shape of a distribution | [11](11_deconvolution_bayesian_models.md) |
@@ -267,18 +302,22 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Poisson distribution | Count distribution where variance equals mean | [3](03_rna_sequencing.md) |
 | Poly(A) tail | Chain of adenine bases at the end of most mRNAs; used to capture RNA | [1](01_cells_dna_genes_rna.md) |
 | Positive / negative autocorrelation | Neighbours similar / neighbours opposite | [12](12_spatial_statistics.md) |
+| Positive / negative control | Test that should / should not give a result | [14](14_interpreting_results_reading_papers.md) |
 | Posterior | Distribution of a parameter after seeing the data | [11](11_deconvolution_bayesian_models.md) |
 | Posterior mean | Average of the posterior distribution | [11](11_deconvolution_bayesian_models.md) |
 | Power | Probability of rejecting H₀ when there is a real difference | [10](10_marker_genes_statistics.md) |
+| Preprint | Paper shared publicly before peer review | [15](15_next_steps.md) |
 | Primer | Short single-stranded DNA that gives an enzyme a starting point | [3](03_rna_sequencing.md) |
 | Principal component (PC) | One of these directions | [9](09_pca_graphs_umap_clustering.md) |
 | Principal component analysis (PCA) | Method that finds orthogonal directions of largest variance | [9](09_pca_graphs_umap_clustering.md) |
 | Prior | Distribution of a parameter before seeing the data | [11](11_deconvolution_bayesian_models.md) |
 | Probe | Short DNA or RNA strand that binds one specific target sequence | [5](05_spatial_transcriptomics_visium.md) |
+| Proportion | Abundance of one type divided by the spot's total | [13](13_neighbourhoods_niches.md) |
 | Pseudo-random number generator | Algorithm that produces random-looking numbers from a seed | [7](07_reproducible_project.md) |
 | Pseudobulk | Summing counts per sample and group, to compare samples | [10](10_marker_genes_statistics.md) |
 | Pseudocount | Number added before a logarithm to avoid log(0) | [8](08_qc_normalization.md) |
 | Pseudoreplication | Treating many measurements from one sample as independent samples | [10](10_marker_genes_statistics.md) |
+| pytest | Standard Python tool for running tests | [15](15_next_steps.md) |
 | q05 / q95 | 5% / 95% quantiles of the posterior | [11](11_deconvolution_bayesian_models.md) |
 | Quality control (QC) | Finding and removing unreliable measurements before analysis | [8](08_qc_normalization.md) |
 | Quantile / percentile | Value below which a given share of the data lies | [8](08_qc_normalization.md) |
@@ -286,6 +325,7 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Random variable | Quantity whose value is uncertain | [11](11_deconvolution_bayesian_models.md) |
 | Rank / tie | Position of a value after sorting / equal values sharing a rank | [10](10_marker_genes_statistics.md) |
 | Read | Base sequence reported for one fragment | [3](03_rna_sequencing.md) |
+| Receptor | Protein that binds a ligand and passes a signal into the cell | [13](13_neighbourhoods_niches.md) |
 | Reference genome | Standard DNA sequence of a species, for example GRCh38 | [3](03_rna_sequencing.md) |
 | Reference mapping | Labelling new cells by similarity to an annotated reference | [4](04_single_cell_rna_seq.md) |
 | Regression | Explaining a measured value as a function of known variables | [11](11_deconvolution_bayesian_models.md) |
@@ -299,8 +339,10 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | RNA | Single-stranded molecule similar to DNA, with U instead of T | [1](01_cells_dna_genes_rna.md) |
 | RNA diffusion | Sideways movement of RNA before capture, which blurs boundaries | [5](05_spatial_transcriptomics_visium.md) |
 | RNA sequencing (RNA-seq) | Determining the sequences of many RNA molecules to measure gene expression | [3](03_rna_sequencing.md) |
+| Robust | Unchanged across reasonable analysis choices | [14](14_interpreting_results_reading_papers.md) |
 | Robust statistic | Statistic that a few extreme values barely change | [8](08_qc_normalization.md) |
 | Row-standardization | Dividing each row of *W* by its sum, so each row sums to 1 | [12](12_spatial_statistics.md) |
+| Scale bar | Bar of known length on an image or map | [14](14_interpreting_results_reading_papers.md) |
 | Scale factor | Number that converts full-resolution coordinates to a smaller image | [5](05_spatial_transcriptomics_visium.md) |
 | Scaling | Setting each gene to variance 1 before PCA | [9](09_pca_graphs_umap_clustering.md) |
 | Score (PCA) | A spot's coordinate on a principal component | [9](09_pca_graphs_umap_clustering.md) |
@@ -308,6 +350,7 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Secondary lymphoid organs | Organs where adaptive immune responses start: lymph nodes, tonsils, spleen | [4](04_single_cell_rna_seq.md) |
 | Seed | Starting value of a pseudo-random number generator | [7](07_reproducible_project.md) |
 | Semantic versioning | `MAJOR.MINOR.PATCH` version numbers that signal the size of a change | [7](07_reproducible_project.md) |
+| Sensitivity analysis | Repeating an analysis with other reasonable choices | [14](14_interpreting_results_reading_papers.md) |
 | Sequencing by synthesis | Illumina method that reads one base per cycle with fluorescent nucleotides | [3](03_rna_sequencing.md) |
 | Sequencing depth | Number of reads per sample, cell, or spot | [3](03_rna_sequencing.md) |
 | Sequencing library | Final collection of DNA fragments with adapters, ready for sequencing | [3](03_rna_sequencing.md) |
@@ -334,6 +377,7 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Spatial weight matrix (*W*) | Matrix of neighbour weights between all pairs of spots | [12](12_spatial_statistics.md) |
 | SpatialData | scverse format for images, shapes, and tables of spatial data | [6](06_python_data_stack_anndata.md) |
 | Spatially aware clustering | Clustering that uses both expression and location | [9](09_pca_graphs_umap_clustering.md) |
+| Spearman correlation | Correlation of the ranks of two variables | [13](13_neighbourhoods_niches.md) |
 | Splice-aware aligner | Aligner that can map reads across exon junctions | [3](03_rna_sequencing.md) |
 | Spot | 55 µm circle of capture oligos on a Visium slide | [5](05_spatial_transcriptomics_visium.md) |
 | `src/` layout | Convention of placing the package one level below the project root | [7](07_reproducible_project.md) |
@@ -342,10 +386,12 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Standard error | Measure of how much a mean varies between repeated samples | [10](10_marker_genes_statistics.md) |
 | Stress-response genes | Genes activated by stress, for example during dissociation (`FOS`, `JUN`) | [4](04_single_cell_rna_seq.md) |
 | Stromal cell | A non-immune cell that builds the structure of an organ | [2](02_immune_system_lymph_node.md) |
+| Supplementary material | Extra figures, tables, and methods published with a paper | [14](14_interpreting_results_reading_papers.md) |
 | t-SNE | Older 2D visualization method with similar goals to UMAP | [9](09_pca_graphs_umap_clustering.md) |
 | t-test / Welch's t-test | Test comparing two means / version allowing unequal variances | [10](10_marker_genes_statistics.md) |
 | Target sum | Total that each spot is scaled to (here 10,000) | [8](08_qc_normalization.md) |
 | Technology effect (*m*g) | Gene-specific detection difference between Visium and single-cell data | [11](11_deconvolution_bayesian_models.md) |
+| Test (software) | Small function that checks one behaviour of code with an `assert` | [15](15_next_steps.md) |
 | Test statistic | One number that summarizes how far the data are from H₀ | [10](10_marker_genes_statistics.md) |
 | Tfh cell | T follicular helper cell; helps B cells in germinal centres | [2](02_immune_system_lymph_node.md) |
 | Tissue optimization | Experiment that finds the best permeabilization time for a tissue | [5](05_spatial_transcriptomics_visium.md) |
@@ -355,6 +401,7 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Transcriptome | All RNA molecules in a cell or sample at one moment | [1](01_cells_dna_genes_rna.md) |
 | Translation | Building a protein from an mRNA on a ribosome | [1](01_cells_dna_genes_rna.md) |
 | Treg | Regulatory T cell; suppresses immune responses | [2](02_immune_system_lymph_node.md) |
+| Triangulation | Supporting a conclusion with independent lines of evidence | [14](14_interpreting_results_reading_papers.md) |
 | Type hint | Annotation of the expected type of a variable or return value | [7](07_reproducible_project.md) |
 | Type I error (false positive) | Rejecting H₀ when it is true | [10](10_marker_genes_statistics.md) |
 | Type II error (false negative) | Not rejecting H₀ when it is false | [10](10_marker_genes_statistics.md) |
@@ -377,6 +424,7 @@ All technical terms from the booklet, in alphabetical order. The chapter column 
 | Volcano plot | Plot of logFC against −log₁₀ p-value for all genes | [10](10_marker_genes_statistics.md) |
 | Weighted graph / weight | Graph with a number on each edge | [9](09_pca_graphs_umap_clustering.md) |
 | Wilcoxon rank-sum test (Mann–Whitney U) | Test comparing two groups by the ranks of their values | [10](10_marker_genes_statistics.md) |
+| Workflow manager | Tool that runs a pipeline of steps and reruns only changed parts (Snakemake, Nextflow) | [15](15_next_steps.md) |
 | Working tree | The files as they are on disk | [7](07_reproducible_project.md) |
 | YAML | Text format for configuration files | [7](07_reproducible_project.md) |
 | z-score | Distance from the group mean in standard deviations | [8](08_qc_normalization.md) |
